@@ -1174,12 +1174,12 @@ Create components/communications/NotificationPreferences.tsx:
 **Goal:** Chain pharmacy support with centralized reporting, inventory sharing, and consolidated admin.
 
 ### Deliverables
-- [ ] Super admin pharmacy management portal
-- [ ] Cross-location patient record access
-- [ ] Inventory transfer between locations
-- [ ] Consolidated reporting across all locations
-- [ ] Per-location settings and staff management
-- [ ] Prescription transfer between locations
+- [x] Super admin pharmacy management portal
+- [x] Cross-location patient record access
+- [x] Inventory transfer between locations
+- [x] Consolidated reporting across all locations
+- [x] Per-location settings and staff management
+- [x] Prescription transfer between locations
 
 ### Codex CLI Skill
 
@@ -1216,12 +1216,12 @@ codex "Create components/prescriptions/TransferForm.tsx:
 **Goal:** AI-powered demand forecasting, automated prior auth, clinical decision support, and AI pharmacist chatbot.
 
 ### Deliverables
-- [ ] AI demand forecasting for inventory
-- [ ] Automated prior authorization generation
-- [ ] AI medication therapy management suggestions
-- [ ] Patient medication adherence AI scoring
-- [ ] AI pharmacist chatbot (24/7 patient Q&A)
-- [ ] Drug shortage alert integration (OpenFDA)
+- [x] AI demand forecasting for inventory
+- [x] Automated prior authorization generation
+- [x] AI medication therapy management suggestions
+- [x] Patient medication adherence AI scoring
+- [x] AI pharmacist chatbot (24/7 patient Q&A)
+- [x] Drug shortage alert integration (OpenFDA)
 
 ### Codex CLI Skill
 
@@ -1278,12 +1278,12 @@ codex "Create a Supabase Edge Function supabase/functions/check-drug-shortages/i
 **Goal:** Progressive Web App for mobile use, WCAG 2.1 AA compliance, offline support for critical workflows.
 
 ### Deliverables
-- [ ] PWA manifest and service worker
-- [ ] Offline prescription queue view
-- [ ] Mobile-optimized POS
-- [ ] Push notifications
-- [ ] WCAG 2.1 AA audit and fixes
-- [ ] Keyboard navigation throughout
+- [x] PWA manifest and service worker
+- [x] Offline prescription queue view
+- [x] Mobile-optimized POS
+- [x] Push notifications
+- [x] WCAG 2.1 AA audit and fixes
+- [x] Keyboard navigation throughout
 
 ### Codex CLI Skill
 
